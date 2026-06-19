@@ -1,0 +1,15 @@
+# Raw source files (not part of the deployed site)
+attachments/
+attachments (1)/
+*.pdf
+IMG-*.jpg
+Blue*.jpg
+Digital*.jpg
+Download*.jpg
+download*.jpg
+Fluid*.jpg
+Indigo*.jpg
+Light*.jpg
+Modern*.jpg
+node_modules/
+.vercel/
